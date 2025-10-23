@@ -1,0 +1,70 @@
+/* Root CSS variable for accent color */
+:root {
+    --accent-color: #800000;
+}
+
+/* Body */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+}
+
+/* Links hover/focus */
+a:hover,
+a:focus {
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+/* Header styles */
+header {
+    /* Additional header styles can go here */
+}
+
+header img {
+    float: left;
+}
+
+header h2 {
+    font-size: 170%;
+    color: var(--accent-color);
+    text-indent: 30px;
+}
+
+header h3 {
+    font-size: 130%;
+    font-style: italic;
+    text-indent: 30px;
+}
+
+/* Main content */
+main {
+    clear: left;
+}
+
+main h1 {
+    font-size: 150%;
+}
+
+main h2 {
+    color: var(--accent-color);
+    font-size: 130%;
+}
+
+main h3 {
+    font-size: 105%;
+}
+
+/* Footer */
+footer p {
+    text-align: center;
+}
+
+/* Special classes */
+.large {
+    font-size: 125%;
+}
+
+.shadow {
+    box-shadow: 0 4px 8px var(--accent-color);
+}
